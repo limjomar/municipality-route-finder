@@ -1,0 +1,41 @@
+{
+  "municipality": "Vigan City, Ilocos Sur (simplified historic center)",
+  "nodes": [
+    "Plaza Salcedo", "Plaza Burgos", "Vigan Cathedral", "Calle Crisologo",
+    "Crisologo Museum", "Syquia Mansion", "Padre Burgos House",
+    "Burgos National Museum", "Ilocos Sur Provincial Capitol", "Vigan City Hall",
+    "Vigan Public Market", "Arce Mansion", "Pagburnayan Pottery",
+    "Vigan Convention Center", "Mestizo District", "Quirino Boulevard",
+    "Quezon Avenue", "Burgos Street",
+    "Bantay Bell Tower", "Baluarte Zoo"
+  ],
+  "edges": [
+    ["Plaza Salcedo", "Vigan Cathedral"],
+    ["Plaza Salcedo", "Quezon Avenue"],
+    ["Plaza Salcedo", "Burgos Street"],
+    ["Plaza Salcedo", "Syquia Mansion"],
+    ["Vigan Cathedral", "Burgos Street"],
+    ["Vigan Cathedral", "Plaza Burgos"],
+    ["Vigan Cathedral", "Crisologo Museum"],
+    ["Plaza Burgos", "Burgos Street"],
+    ["Plaza Burgos", "Mestizo District"],
+    ["Plaza Burgos", "Ilocos Sur Provincial Capitol"],
+    ["Quezon Avenue", "Ilocos Sur Provincial Capitol"],
+    ["Quezon Avenue", "Vigan City Hall"],
+    ["Burgos Street", "Burgos National Museum"],
+    ["Burgos National Museum", "Padre Burgos House"],
+    ["Padre Burgos House", "Mestizo District"],
+    ["Mestizo District", "Calle Crisologo"],
+    ["Mestizo District", "Quirino Boulevard"],
+    ["Calle Crisologo", "Crisologo Museum"],
+    ["Calle Crisologo", "Arce Mansion"],
+    ["Calle Crisologo", "Vigan Public Market"],
+    ["Crisologo Museum", "Arce Mansion"],
+    ["Quirino Boulevard", "Syquia Mansion"],
+    ["Quirino Boulevard", "Vigan Convention Center"],
+    ["Vigan Public Market", "Pagburnayan Pottery"],
+    ["Vigan Public Market", "Vigan City Hall"],
+    ["Pagburnayan Pottery", "Vigan Convention Center"],
+    ["Bantay Bell Tower", "Baluarte Zoo"]
+  ]
+}
